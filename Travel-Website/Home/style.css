@@ -1,0 +1,158 @@
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial,sans-serif;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #ffffff;
+}
+
+/* Logo */
+.logo {
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+    color: #c49a45;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Links Style */
+.nav-links a {
+    text-decoration: none;
+    color: #1b2b42;
+    font-size: 17px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    color: #c49a45;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url("images/pyramids.jpg.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+}
+
+/* Hero Content */
+.hero-content {
+    max-width: 800px;
+}
+
+/* Main Heading */
+.hero h1 {
+    font-size: 55px;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+/* Description */
+.hero p {
+    font-size: 19px;
+    color: #eeeeee;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* Explore Button */
+.hero-btn {
+    display: inline-block;
+    background-color: #c49a45;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.hero-btn:hover {
+    background-color: #a77e2e;
+    transform: translateY(-3px);
+}
+/* Featured Destinations Section */
+.featured-destinations {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+/* Section Heading */
+.featured-destinations h2 {
+    font-size: 36px;
+    color: #1b2b42;
+    margin-bottom: 15px;
+}
+
+/* Section Description */
+.featured-destinations p {
+    font-size: 17px;
+    color: #666666;
+    margin-bottom: 40px;
+}
+/* Destination Container */
+.destination-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Destination Card */
+.destination-card {
+    width: 33.33%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+/* Destination Images */
+.destination-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Destination Names */
+.destination-card h3 {
+    font-size: 24px;
+    color: #1b2b42;
+    padding: 18px 10px;
+    text-align: center;
+}
+
+/* Card Hover */
+.destination-card:hover {
+    transform: translateY(-5px);
+}
