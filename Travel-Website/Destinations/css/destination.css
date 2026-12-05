@@ -1,0 +1,145 @@
+/* ===== Destination pages (Luxor, Aswan, ...) ===== */
+
+/* Back button */
+.back {
+  display: inline-block;
+  margin-bottom: 24px;
+  padding: 10px 24px;
+  border: 1.5px solid var(--gold);
+  border-radius: 40px;
+  color: var(--gold-dark);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.25s, color 0.25s;
+}
+
+.back:hover {
+  background: var(--gold);
+  color: var(--white);
+}
+
+.hero {
+  padding: 30px 0 24px;
+}
+
+.hero p {
+  max-width: 620px;
+  font-size: 1.15rem;
+  margin: 0;
+}
+
+/* Quick facts row */
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 50px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.facts strong {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--gold-dark);
+}
+
+.facts span {
+  display: block;
+  font-size: 0.9rem;
+}
+
+/* Section headings */
+main h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 50px 0 18px;
+}
+
+/* Photo gallery: the first box is big, the others are smaller */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 190px;
+  gap: 14px;
+}
+
+.gallery figure {
+  position: relative;
+  margin: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(31, 42, 60, 0.12);
+  background-size: cover;
+  background-position: center;
+}
+
+.gallery figure:first-child {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.gallery figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 34px 16px 12px;
+  color: #ffffff;
+  background: linear-gradient(to top, rgba(31, 42, 60, 0.8), transparent);
+}
+
+/* Attraction cards */
+.attractions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.attractions article {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 4px 18px rgba(31, 42, 60, 0.1);
+}
+
+.attractions h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0 0 6px;
+}
+
+.attractions p {
+  margin: 0;
+}
+
+/* viewing available trips button */
+.view {
+  display: inline-block;
+  margin-top: 44px;
+  padding: 14px 34px;
+  background: var(--gold);
+  color: var(--white);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 40px;
+  transition: background 0.25s;
+}
+
+.book:hover {
+  background: var(--gold-dark);
+}
+
+/* On small screens, the gallery becomes two columns */
+@media (max-width: 700px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 150px;
+  }
+  .gallery figure:first-child {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+}

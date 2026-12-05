@@ -1,0 +1,6 @@
+/* Aswan gallery photos */
+.gallery figure:nth-child(1) { background-image: url(../images/aswan/philae-temple.jpg); }
+.gallery figure:nth-child(2) { background-image: url(../images/aswan/abu-simbel.jpg); }
+.gallery figure:nth-child(3) { background-image: url(../images/aswan/felucca.jpg); }
+.gallery figure:nth-child(4) { background-image: url(../images/aswan/nubian-village.jpg); }
+.gallery figure:nth-child(5) { background-image: url(../images/aswan/aswan-high-dam.jpg); }

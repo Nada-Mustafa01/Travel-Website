@@ -1,0 +1,8 @@
+
+
+/* Luxor gallery photos */
+.gallery figure:nth-child(1) { background-image: url(../images/luxor/karnak.jpg); }
+.gallery figure:nth-child(2) { background-image: url(../images/luxor/valley-of-the-kings.jpg); }
+.gallery figure:nth-child(3) { background-image: url(../images/luxor/luxor-temple.jpg); }
+.gallery figure:nth-child(4) { background-image: url(../images/luxor/hatshepsut.jpg); }
+.gallery figure:nth-child(5) { background-image: url(../images/luxor/balloon-at-sunrise.jpg); }

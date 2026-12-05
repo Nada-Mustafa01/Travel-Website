@@ -1,0 +1,152 @@
+/* ===== Shared colors and font: ===== */
+:root {
+  --gold: #c8964a;
+  --gold-dark: #a8762f;
+  --navy: #1f2a3c;
+  --text: #4a5363;
+  --bg: #f7f4ef;
+  --white: #ffffff;
+  --line: #e6dfd3;
+  --font: 'Segoe UI', Arial, sans-serif;
+}
+
+/* The whole page */
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  
+}
+
+/* The top part */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 18px 6%;
+  background: var(--white);
+  box-shadow: 0 2px 10px rgba(31, 42, 60, 0.08);
+}
+
+header > a {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--gold);
+  text-decoration: none;
+}
+
+nav a {
+  margin-left: 26px;
+  color: var(--navy);
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+/* The main content */
+main {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 40px 6% 70px;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--navy);
+  margin: 0 0 14px;
+}
+
+main > p {
+  max-width: 600px;
+  font-size: 1.1rem;
+}
+
+/* The grid that holds the cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 26px;
+  margin-top: 40px;
+}
+
+/* One card */
+.card {
+  display: block;
+  background: var(--white);
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  padding-bottom: 24px;
+  box-shadow: 0 4px 18px rgba(31, 42, 60, 0.1);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 28px rgba(31, 42, 60, 0.16);
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 18px 0 4px;
+  padding: 0 22px;
+}
+
+.card p {
+  margin: 0;
+  padding: 0 22px;
+  font-size: 0.95rem;
+}
+
+.card span {
+  display: inline-block;
+  margin: 16px 22px 0;
+  padding: 8px 20px;
+  border: 1.5px solid var(--gold);
+  border-radius: 40px;
+  color: var(--gold-dark);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background 0.25s, color 0.25s;
+}
+
+.card:hover span {
+  background: var(--gold);
+  color: var(--white);
+}
+
+/* The picture area of each card */
+.card-picture {
+  height: 220px;
+  background-size: cover;
+  background-position: center;
+}
+.card:nth-child(1) .card-picture { background-image: url(../images/luxor/karnak.jpg), linear-gradient(160deg, #e8b04f, #8a4a1c); }
+.card:nth-child(2) .card-picture { background-image: url(../images/aswan/abu-simbel.jpg), linear-gradient(160deg, #7fd1c0, #c9923a); }
+.card:nth-child(3) .card-picture { background-image: url(../images/hurghada/sunset-red-sea.jpg), linear-gradient(160deg, #4fb7d9, #1d4f8c); }
+.card:nth-child(4) .card-picture { background-image: url(../images/sharm/sharm.jpg), linear-gradient(160deg, #e8825a, #7a2f2a); }
+.card:nth-child(5) .card-picture { background-image: url(../images/giza/sound-and-light.jpg), linear-gradient(160deg, #f5dc9b, #a8742a); }
+/* The bottom part */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: var(--white);
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+}

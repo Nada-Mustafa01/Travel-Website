@@ -1,0 +1,6 @@
+/* Hurghada gallery photos */
+.gallery figure:nth-child(1) { background-image: url(../images/hurghada/giftun-island.jpg); }
+.gallery figure:nth-child(2) { background-image: url(../images/hurghada/coral-reef.jpg); }
+.gallery figure:nth-child(3) { background-image: url(../images/hurghada/desert-safari.jpg); }
+.gallery figure:nth-child(4) { background-image: url(../images/hurghada/hurghada-marina.jpg); }
+.gallery figure:nth-child(5) { background-image: url(../images/hurghada/sunset-red-sea.jpg); }

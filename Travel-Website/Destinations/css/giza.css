@@ -1,0 +1,6 @@
+/* Giza gallery photos */
+.gallery figure:nth-child(1) { background-image: url(../images/giza/great-pyramid.jpg); }
+.gallery figure:nth-child(2) { background-image: url(../images/giza/great-sphinx.jpg); }
+.gallery figure:nth-child(3) { background-image: url(../images/giza/grand-egyptian-museum.jpg); }
+.gallery figure:nth-child(4) { background-image: url(../images/giza/camel-sunset.jpg); }
+.gallery figure:nth-child(5) { background-image: url(../images/giza/sound-and-light.jpg); }
