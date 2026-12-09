@@ -1,0 +1,234 @@
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #333333;
+}
+
+
+/* NAVBAR */
+
+header {
+    background: #ffffff;
+    width: 100%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 4%;
+}
+
+.logo h2 {
+    color: #b99a4b;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    display: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #26313c;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #b99a4b;
+}
+
+
+/* ABOUT HERO */
+
+.about-section {
+    height: 620px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.55),
+    rgba(0,0,0,0.55)),
+    url("images/egypt.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.about-overlay h1 {
+    color: white;
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+.about-overlay p {
+    color: white;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+
+/* WHO WE ARE */
+
+.who-we-are {
+    padding: 80px 8%;
+    background: #ffffff;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    color: #b99a4b;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+
+/* WHY CHOOSE US */
+
+.why-us {
+    background: #f8f5ee;
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.why-us > h2 {
+    color: #b99a4b;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 35px 22px;
+    border-radius: 12px;
+    border: 1px solid #e2d3aa;
+    flex: 1;
+    min-width: 220px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #b99a4b;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.card p {
+    color: #555555;
+    line-height: 1.7;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #26313c;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+footer h3 {
+    color: #d2ad59;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+
+    .about-section {
+        height: 400px;
+    }
+
+    .about-overlay h1 {
+        font-size: 35px;
+    }
+
+    .about-overlay p {
+        font-size: 16px;
+    }
+
+}
