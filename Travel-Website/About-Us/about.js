@@ -17,25 +17,6 @@ navLinks.forEach(link => {
 });
 
 
-// ===== ABOUT SECTION ANIMATION =====
-
-window.addEventListener("load", function() {
-
-    const aboutSection = document.querySelector(".about-section");
-
-    aboutSection.style.opacity = "0";
-
-    setTimeout(function() {
-
-        aboutSection.style.transition = "opacity 1.5s ease";
-
-        aboutSection.style.opacity = "1";
-
-    }, 200);
-
-});
-
-
 // ===== WHY CHOOSE US CARDS =====
 
 const cards = document.querySelectorAll(".card");
