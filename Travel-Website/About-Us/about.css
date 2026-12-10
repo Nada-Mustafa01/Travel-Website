@@ -25,7 +25,8 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 4%;
+    padding: 20px 60px;
+    background-color: #ffffff
 }
 
 .logo h2 {
@@ -63,9 +64,10 @@ header {
     height: 620px;
 
     background:
-    linear-gradient(rgba(0,0,0,0.55),
-    rgba(0,0,0,0.55)),
-    url("images/egypt.jpg");
+    linear-gradient(rgba(0,0,0,0.35),
+    rgba(0,0,0,0.355)),
+    url("../Home/images/pyramids.jpg.jpeg");
+
 
     background-size: cover;
     background-position: center;
@@ -201,14 +203,24 @@ footer p {
 @media screen and (max-width: 900px) {
 
     .navbar {
-        flex-direction: column;
-        gap: 20px;
+        flex-direction: row;
+        padding: 15px 20px;
+        gap: 10px;
+    }
+
+    .logo h2 {
+        font-size: 25px;
     }
 
     .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
+        flex-wrap: nowrap;
+        justify-content: flex-end;
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+        white-space: nowrap;
     }
 
     .about-container {
