@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102238" />
+  <title>Book a Trip - Egypt Unveiled</title>
+  <link rel="stylesheet" href="Booking.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">Egypt Unveiled</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#booking-form" class="active" aria-current="page">Booking</a>
+    </nav>
+  </header>
+
+  <main class="booking-page">
+    <section class="booking-intro" aria-labelledby="page-title">
+      <span class="eyebrow">YOUR EGYPTIAN ADVENTURE STARTS HERE</span>
+      <h1 id="page-title">Plan your trip</h1>
+      <p>Choose a journey, tell us who’s coming, and get ready to explore Egypt.</p>
+    </section>
+
+    <div class="booking-layout">
+      <section class="booking-card" aria-labelledby="form-title">
+        <div class="card-heading">
+          <div>
+            <span class="step-label">TRIP DETAILS</span>
+            <h2 id="form-title">Book your experience</h2>
+          </div>
+          <span class="heading-mark" aria-hidden="true">✦</span>
+        </div>
+
+        <form id="booking-form">
+          <div class="field field-wide">
+            <label for="trip-select">Choose your trip</label>
+            <select id="trip-select" name="trip" required>
+              <option value="">Select a trip</option>
+              <option value="1">Ancient Wonders of Giza</option>
+              <option value="6">Grand Egyptian Museum Experience</option>
+              <option value="2">Luxor Temple &amp; Valley of Kings</option>
+              <option value="3">Nubian Heritage &amp; Philae Tour</option>
+              <option value="4">Red Sea Diving &amp; Ras Mohammed</option>
+              <option value="5">Giftun Island &amp; Coral Escape</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="departure-date">Departure date</label>
+              <input id="departure-date" name="departureDate" type="date" required />
+            </div>
+            <div class="field">
+              <label for="travelers">Number of people</label>
+              <div class="number-control">
+                <button type="button" class="stepper" id="decrease-travelers" aria-label="Remove one person">−</button>
+                <input id="travelers" name="travelers" type="number" min="1" max="12" value="1" required />
+                <button type="button" class="stepper" id="increase-travelers" aria-label="Add one person">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-divider">
+            <span class="step-label">YOUR INFORMATION</span>
+            <span class="divider-line"></span>
+          </div>
+
+          <div class="field">
+            <label for="customer-name">Full name</label>
+            <input id="customer-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required />
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="customer-email">Email address</label>
+              <input id="customer-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+            </div>
+            <div class="field">
+              <label for="customer-phone">Phone number</label>
+              <input id="customer-phone" name="phone" type="tel" autocomplete="tel" placeholder="+20 100 000 0000" required />
+            </div>
+          </div>
+
+          <div class="booking-total" aria-live="polite">
+            <div>
+              <span class="total-caption">ESTIMATED TOTAL</span>
+              <small id="price-note">Choose a trip to see the price</small>
+            </div>
+            <strong id="total-price">—</strong>
+          </div>
+
+          <button class="submit-button" type="submit">Review booking <span aria-hidden="true">→</span></button>
+          <p class="form-note">Prices are shown in USD. Your details stay in this demo and are not sent to a booking service.</p>
+          <div class="form-message" id="form-message" role="status" tabindex="-1" hidden></div>
+        </form>
+      </section>
+
+      <aside class="trip-preview" aria-labelledby="preview-title">
+        <img id="trip-image" src="images/giza.jpg" alt="The Great Pyramids of Giza" />
+        <div class="preview-shade"></div>
+        <div class="preview-content">
+          <span class="preview-kicker">YOUR SELECTED JOURNEY</span>
+          <h2 id="preview-title">A trip worth remembering</h2>
+          <p id="trip-meta">Pick a trip to see its destination and duration.</p>
+          <div class="preview-price">
+            <strong id="price-per-person">—</strong>
+            <span>per person</span>
+          </div>
+        </div>
+        <span class="preview-tag" aria-hidden="true">EGYPT<br /><strong>UNVEILED</strong></span>
+      </aside>
+    </div>
+  </main>
+
+  <script src="Booking.js"></script>
+</body>
+</html>
