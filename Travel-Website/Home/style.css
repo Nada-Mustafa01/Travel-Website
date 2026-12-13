@@ -1,9 +1,7 @@
 /* General Settings */
 * {
     margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial,sans-serif;
+    font-family:Arial;
 }
 
 /* Navigation Bar */
@@ -75,7 +73,7 @@
 /* Description */
 .hero p {
     font-size: 19px;
-    color: #eeeeee;
+    color: #ffffff;
     line-height: 1.8;
     margin-bottom: 35px;
 }
