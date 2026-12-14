@@ -42,13 +42,17 @@ header > a {
   color: var(--gold);
   text-decoration: none;
 }
-
+nav{
+  display: flex;
+}
 nav a {
   margin-left: 26px;
   color: var(--navy);
   text-decoration: none;
   font-size: 1.05rem;
   font-weight: 600;
+ 
+ 
 }
 
 nav a:hover {
