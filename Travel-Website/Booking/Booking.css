@@ -2,14 +2,16 @@
 
 :root {
   color-scheme: light;
-  --ink: #172b42;
+  --ink: #1b2b42;
   --muted: #758295;
   --gold: #c8a252;
-  --gold-dark: #a98236;
+  --gold-dark: #c49a45;
   --line: #e8edf2;
 }
 
-* { box-sizing: border-box; }
+* { margin: 0;
+    font-family:Arial;
+     box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -35,6 +37,12 @@ body {
   font-size: 23px;
   font-weight: 700;
   white-space: nowrap;
+  
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
 }
 
 .nav-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 23px; }
